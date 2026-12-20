@@ -11,7 +11,7 @@
 
 - 🎓 B.Tech in Computer Science and Engineering at **PES University, Bangalore**
 - 🌱 Currently exploring **Full Stack Development, AI/ML, Distributed Systems, and Data Analytics**
-- 🧠 Solved **300+ DSA problems**
+- 🧠 Solved **400+ DSA problems**
 - ⚡ I enjoy building products that are both **useful and visually polished**
 - 🎯 Interested in **Software Engineering, Backend Systems, Full Stack Apps, and Intelligent Products**
 
